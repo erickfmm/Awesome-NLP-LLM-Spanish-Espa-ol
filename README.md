@@ -45,6 +45,7 @@ Si quieres cursos, libros y tutoriales aprobados (y probados) por mi: [Ruta de A
 * [Corpus: Instructions in Spanish and related languages (SomosNLP)](https://huggingface.co/collections/somosnlp/corpus-instructions-in-spanish-and-related-languages): Colección de datasets de instrucciones/SFT para afinar modelos en español
 * [Instruction-Tuned Models ES (SomosNLP)](https://huggingface.co/collections/somosnlp/instruction-tuned-models-es): Curación de modelos instruct en español y lenguas cercanas (ahorra horas de búsqueda)
 * [Awesome IA para Pymes](https://github.com/MatiasConsultor/awesome-ia-pymes): Lista curada de herramientas de IA en español para pymes y autónomos sin perfil técnico, organizada por área de negocio y con una sección de privacidad y RGPD
+* [Radar de modelos de IA (SynapseBit)](https://synapsebit.com/radar/): Directorio gratuito en español, actualizado a diario, con los modelos de IA más recientes y más usados por categoría (lenguaje, imagen, voz, programación y más), con licencia y uso comercial.
 
 ## 🤖 LLM en Español
 * [LINCE ZERO](https://huggingface.co/clibrain/lince-zero): Modelo español simple (ZERO), hay una versión FULL que hay que solicitarla
